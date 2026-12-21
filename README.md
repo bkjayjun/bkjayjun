@@ -20,5 +20,6 @@ I build radar-sensor–based healthcare and IoT platforms — from embedded firm
 | RadarMind-Tablet | Multi-broker MQTT radar monitoring Android app | Kotlin |
 | WellMind | Radar-based wellness Android app | Dart (Flutter) |
 | LifeMind | Radar-based daily-life monitoring Android app | Dart (Flutter) |
+| SmartCareSensors | Zigbee/WiFi/BLE Hub and Zigbee Sensors | C++ |
 
 > 🔒 Source code for these projects is private.
